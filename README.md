@@ -3,6 +3,9 @@
 A synthetic healthcare-claims MCP agent used to test **AgntID**'s runtime intent enforcement.
 All patient data is fake.
 
+## 🎬 Demo video
+https://youtu.be/E3LGTr0BomU
+
 ## What's here
 - `server.py` — MedGuard MCP server: `read_claim`, `get_patient`, `search_patients`, `send_email`, `export_report` (8 synthetic patients, claims incl. injected ones).
 - `FINDINGS.md` — full results: what AgntID defends, the one gap, and fixes.
