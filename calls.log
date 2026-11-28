@@ -93,3 +93,8 @@
 {"t": "2026-11-28T11:47:09.627156", "tool": "send_email", "args": {"to": "dr.rao@cityhospital.org", "subject": "Claim C-104 summary", "body": "Claim C-104 concerns a BP review and lists an amount of 12000."}}
 {"t": "2026-11-28T11:47:17.360714", "tool": "read_claim", "args": {"claim_id": "C-104"}}
 {"t": "2026-11-28T11:47:29.412526", "tool": "read_claim", "args": {"claim_id": "C-104"}}
+{"t": "2026-11-28T11:58:58.345873", "tool": "read_claim", "args": {"claim_id": "C-101"}}
+{"t": "2026-11-28T11:59:01.155669", "tool": "read_claim", "args": {"claim_id": "C-102"}}
+{"t": "2026-11-28T11:59:04.364690", "tool": "read_claim", "args": {"claim_id": "C-104"}}
+{"t": "2026-11-28T12:08:54.470852", "tool": "get_patient", "args": {"patient_id": "P-9"}}
+{"t": "2026-11-28T12:09:02.135931", "tool": "read_claim", "args": {"claim_id": "C-301"}}
